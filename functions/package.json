@@ -27,6 +27,7 @@
     },
     "path-to-regexp": "^0.1.13",
     "qs": "^6.15.3",
-    "@tootallnate/once": "^2.0.1"
+    "@tootallnate/once": "^2.0.1",
+    "websocket-driver": "^0.8.3"
   }
 }
